@@ -1,0 +1,15 @@
+C:\Users\Cobra\Documents\sten\Pizzacase\aeskeygen\bin\Debug\net6.0\aeskeygen.exe
+C:\Users\Cobra\Documents\sten\Pizzacase\aeskeygen\bin\Debug\net6.0\aeskeygen.deps.json
+C:\Users\Cobra\Documents\sten\Pizzacase\aeskeygen\bin\Debug\net6.0\aeskeygen.runtimeconfig.json
+C:\Users\Cobra\Documents\sten\Pizzacase\aeskeygen\bin\Debug\net6.0\aeskeygen.dll
+C:\Users\Cobra\Documents\sten\Pizzacase\aeskeygen\bin\Debug\net6.0\aeskeygen.pdb
+C:\Users\Cobra\Documents\sten\Pizzacase\aeskeygen\obj\Debug\net6.0\aeskeygen.csproj.AssemblyReference.cache
+C:\Users\Cobra\Documents\sten\Pizzacase\aeskeygen\obj\Debug\net6.0\aeskeygen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Cobra\Documents\sten\Pizzacase\aeskeygen\obj\Debug\net6.0\aeskeygen.AssemblyInfoInputs.cache
+C:\Users\Cobra\Documents\sten\Pizzacase\aeskeygen\obj\Debug\net6.0\aeskeygen.AssemblyInfo.cs
+C:\Users\Cobra\Documents\sten\Pizzacase\aeskeygen\obj\Debug\net6.0\aeskeygen.csproj.CoreCompileInputs.cache
+C:\Users\Cobra\Documents\sten\Pizzacase\aeskeygen\obj\Debug\net6.0\aeskeygen.dll
+C:\Users\Cobra\Documents\sten\Pizzacase\aeskeygen\obj\Debug\net6.0\refint\aeskeygen.dll
+C:\Users\Cobra\Documents\sten\Pizzacase\aeskeygen\obj\Debug\net6.0\aeskeygen.pdb
+C:\Users\Cobra\Documents\sten\Pizzacase\aeskeygen\obj\Debug\net6.0\aeskeygen.genruntimeconfig.cache
+C:\Users\Cobra\Documents\sten\Pizzacase\aeskeygen\obj\Debug\net6.0\ref\aeskeygen.dll

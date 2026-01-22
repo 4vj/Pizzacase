@@ -1,0 +1,213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Cobra\\Documents\\sten\\Pizzacase\\Pizzacase\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C796976-9A9C-40B3-AFC3-3B90FE01DE8A}|Pizzacase.csproj|c:\\users\\cobra\\documents\\sten\\pizzacase\\pizzacase\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C796976-9A9C-40B3-AFC3-3B90FE01DE8A}|Pizzacase.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C796976-9A9C-40B3-AFC3-3B90FE01DE8A}|Pizzacase.csproj|c:\\users\\cobra\\documents\\sten\\pizzacase\\pizzacase\\interfaces\\ipizzavisitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C796976-9A9C-40B3-AFC3-3B90FE01DE8A}|Pizzacase.csproj|solutionrelative:interfaces\\ipizzavisitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C796976-9A9C-40B3-AFC3-3B90FE01DE8A}|Pizzacase.csproj|c:\\users\\cobra\\documents\\sten\\pizzacase\\pizzacase\\classes\\pizzaordervisitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C796976-9A9C-40B3-AFC3-3B90FE01DE8A}|Pizzacase.csproj|solutionrelative:classes\\pizzaordervisitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C796976-9A9C-40B3-AFC3-3B90FE01DE8A}|Pizzacase.csproj|c:\\users\\cobra\\documents\\sten\\pizzacase\\pizzacase\\classes\\simplepizza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C796976-9A9C-40B3-AFC3-3B90FE01DE8A}|Pizzacase.csproj|solutionrelative:classes\\simplepizza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C796976-9A9C-40B3-AFC3-3B90FE01DE8A}|Pizzacase.csproj|c:\\users\\cobra\\documents\\sten\\pizzacase\\pizzacase\\interfaces\\ipizza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C796976-9A9C-40B3-AFC3-3B90FE01DE8A}|Pizzacase.csproj|solutionrelative:interfaces\\ipizza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C796976-9A9C-40B3-AFC3-3B90FE01DE8A}|Pizzacase.csproj|c:\\users\\cobra\\documents\\sten\\pizzacase\\pizzacase\\classes\\communicationstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C796976-9A9C-40B3-AFC3-3B90FE01DE8A}|Pizzacase.csproj|solutionrelative:classes\\communicationstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C796976-9A9C-40B3-AFC3-3B90FE01DE8A}|Pizzacase.csproj|c:\\users\\cobra\\documents\\sten\\pizzacase\\pizzacase\\classes\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C796976-9A9C-40B3-AFC3-3B90FE01DE8A}|Pizzacase.csproj|solutionrelative:classes\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C796976-9A9C-40B3-AFC3-3B90FE01DE8A}|Pizzacase.csproj|c:\\users\\cobra\\documents\\sten\\pizzacase\\pizzacase\\interfaces\\icommunicationstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C796976-9A9C-40B3-AFC3-3B90FE01DE8A}|Pizzacase.csproj|solutionrelative:interfaces\\icommunicationstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C796976-9A9C-40B3-AFC3-3B90FE01DE8A}|Pizzacase.csproj|c:\\users\\cobra\\documents\\sten\\pizzacase\\pizzacase\\classes\\pizzawithtoppings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C796976-9A9C-40B3-AFC3-3B90FE01DE8A}|Pizzacase.csproj|solutionrelative:classes\\pizzawithtoppings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C796976-9A9C-40B3-AFC3-3B90FE01DE8A}|Pizzacase.csproj|c:\\users\\cobra\\documents\\sten\\pizzacase\\pizzacase\\classes\\inputvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C796976-9A9C-40B3-AFC3-3B90FE01DE8A}|Pizzacase.csproj|solutionrelative:classes\\inputvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{f37f5141-198e-4181-9582-7b026ee8f915}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SimplePizza.cs",
+              "DocumentMoniker": "C:\\Users\\Cobra\\Documents\\sten\\Pizzacase\\Pizzacase\\Classes\\SimplePizza.cs",
+              "RelativeDocumentMoniker": "Classes\\SimplePizza.cs",
+              "ToolTip": "C:\\Users\\Cobra\\Documents\\sten\\Pizzacase\\Pizzacase\\Classes\\SimplePizza.cs",
+              "RelativeToolTip": "Classes\\SimplePizza.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwBUAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-15T08:16:31.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PizzaWithToppings.cs",
+              "DocumentMoniker": "C:\\Users\\Cobra\\Documents\\sten\\Pizzacase\\Pizzacase\\Classes\\PizzaWithToppings.cs",
+              "RelativeDocumentMoniker": "Classes\\PizzaWithToppings.cs",
+              "ToolTip": "C:\\Users\\Cobra\\Documents\\sten\\Pizzacase\\Pizzacase\\Classes\\PizzaWithToppings.cs",
+              "RelativeToolTip": "Classes\\PizzaWithToppings.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-15T08:16:31.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PizzaOrderVisitor.cs",
+              "DocumentMoniker": "C:\\Users\\Cobra\\Documents\\sten\\Pizzacase\\Pizzacase\\Classes\\PizzaOrderVisitor.cs",
+              "RelativeDocumentMoniker": "Classes\\PizzaOrderVisitor.cs",
+              "ToolTip": "C:\\Users\\Cobra\\Documents\\sten\\Pizzacase\\Pizzacase\\Classes\\PizzaOrderVisitor.cs",
+              "RelativeToolTip": "Classes\\PizzaOrderVisitor.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-15T08:16:31.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IPizzaVisitor.cs",
+              "DocumentMoniker": "C:\\Users\\Cobra\\Documents\\sten\\Pizzacase\\Pizzacase\\Interfaces\\IPizzaVisitor.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IPizzaVisitor.cs",
+              "ToolTip": "C:\\Users\\Cobra\\Documents\\sten\\Pizzacase\\Pizzacase\\Interfaces\\IPizzaVisitor.cs",
+              "RelativeToolTip": "Interfaces\\IPizzaVisitor.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-15T08:16:31.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IPizza.cs",
+              "DocumentMoniker": "C:\\Users\\Cobra\\Documents\\sten\\Pizzacase\\Pizzacase\\Interfaces\\IPizza.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IPizza.cs",
+              "ToolTip": "C:\\Users\\Cobra\\Documents\\sten\\Pizzacase\\Pizzacase\\Interfaces\\IPizza.cs",
+              "RelativeToolTip": "Interfaces\\IPizza.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-15T08:16:31.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICommunicationStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\Cobra\\Documents\\sten\\Pizzacase\\Pizzacase\\Interfaces\\ICommunicationStrategy.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ICommunicationStrategy.cs",
+              "ToolTip": "C:\\Users\\Cobra\\Documents\\sten\\Pizzacase\\Pizzacase\\Interfaces\\ICommunicationStrategy.cs",
+              "RelativeToolTip": "Interfaces\\ICommunicationStrategy.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-15T08:16:31.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CommunicationStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\Cobra\\Documents\\sten\\Pizzacase\\Pizzacase\\Classes\\CommunicationStrategy.cs",
+              "RelativeDocumentMoniker": "Classes\\CommunicationStrategy.cs",
+              "ToolTip": "C:\\Users\\Cobra\\Documents\\sten\\Pizzacase\\Pizzacase\\Classes\\CommunicationStrategy.cs",
+              "RelativeToolTip": "Classes\\CommunicationStrategy.cs",
+              "ViewState": "AQIAAGoAAAAAAAAAAAAYwAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-15T08:16:31.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DataBaseConnection.cs",
+              "DocumentMoniker": "C:\\Users\\Cobra\\Documents\\sten\\Pizzacase\\Pizzacase\\Classes\\DataBaseConnection.cs",
+              "RelativeDocumentMoniker": "Classes\\DataBaseConnection.cs",
+              "ToolTip": "C:\\Users\\Cobra\\Documents\\sten\\Pizzacase\\Pizzacase\\Classes\\DataBaseConnection.cs",
+              "RelativeToolTip": "Classes\\DataBaseConnection.cs",
+              "ViewState": "AQIAAFcAAAAAAAAAAAAmwFsAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-15T08:16:31.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Cobra\\Documents\\sten\\Pizzacase\\Pizzacase\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Cobra\\Documents\\sten\\Pizzacase\\Pizzacase\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAEAAAAAAAAAAAAAgwBsAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-15T08:16:31.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InputValidation.cs",
+              "DocumentMoniker": "C:\\Users\\Cobra\\Documents\\sten\\Pizzacase\\Pizzacase\\Classes\\InputValidation.cs",
+              "RelativeDocumentMoniker": "Classes\\InputValidation.cs",
+              "ToolTip": "C:\\Users\\Cobra\\Documents\\sten\\Pizzacase\\Pizzacase\\Classes\\InputValidation.cs",
+              "RelativeToolTip": "Classes\\InputValidation.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-15T08:16:30.93Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
